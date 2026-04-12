@@ -1,0 +1,39 @@
+{
+	"nodes":[
+		{"id":"n14","type":"text","text":"### Fi 内倾伦理\nIntroverted Ethics\n\n**关键词：** 内在和谐 · 共鸣 · 道德判断\n\n**心境：** 分析个人情感与立场\n","x":880,"y":-1020,"width":320,"height":255,"color":"2"},
+		{"id":"n13","type":"text","text":"### Fe 外倾伦理\nExtraverted Ethics\n\n**关键词：** 情感氛围 · 合作 · 同情 · 行为伦理\n\n**心境：** 感知情绪氛围，表达感受\n\n","x":880,"y":-710,"width":320,"height":258,"color":"2"},
+		{"id":"n4","type":"text","text":"### Si 内倾感觉\nIntroverted Sensing\n**关键词：**内稳态、连续性、流动、满足感、美学、生活质量、愉悦、品质\n\n**心境：**身体上放松的心境状态，当下的连续性与流动感\n","x":-1240,"y":-1755,"width":320,"height":255,"color":"4"},
+		{"id":"n3","type":"text","text":"## 感觉群 Sensing\n感知轴 — **具体现实**","x":-730,"y":-1555,"width":280,"height":150,"color":"4"},
+		{"id":"n5","type":"text","text":"### Se 外倾感觉\nExtraverted Sensing\n\n**关键词：**即时现实感知、质地、形态、冲击力、范围、广度\n\n**心境：**对自身周围空间和具体环境的觉察，\"现实的感知\"和\"事实性的现实知觉\"\n","x":-1240,"y":-1440,"width":320,"height":280,"color":"4"},
+		{"id":"n6","type":"text","text":"## 直觉群 Intuition\n感知轴 — **抽象可能**","x":-730,"y":-805,"width":280,"height":140,"color":"6"},
+		{"id":"n17","type":"text","text":"## 导出二分法\n\n**外部 ↔ 内部**\nSi Ti Se Te ↔ Ne Fe Ni Fi\n\n**抽象 ↔ 参与**\nTi Te Ni Ne ↔ Fi Fe Si Se\n\n**四象限分组** α · β · γ · δ\n\n→ [[信息二分法 · 导出二分法]]","x":-165,"y":-320,"width":330,"height":360},
+		{"id":"n16","type":"text","text":"## 基本二分法\n\n**静态 ↔ 动态**\nNe Ti Se Fi ↔ Si Fe Ni Te\n\n**外倾 ↔ 内倾**\nNe Fe Se Te ↔ Si Ti Ni Fi\n\n**理性 ↔ 非理性**\nTi Fe Fi Te ↔ Si Ne Ni Se\n\n→ [[信息二分法 · 基本二分法]]","x":-730,"y":-320,"width":340,"height":360},
+		{"id":"n18","type":"text","text":"## 总览矩阵\n\n|元素|静态|外倾|理性|外部|抽象|\n|Si| ✗ | ✗ | ✗ | ✓ | ✗ |\n|Ne| ✓ | ✓ | ✗ | ✗ | ✓ |\n|Ti| ✓ | ✗ | ✓ | ✓ | ✓ |\n|Fe| ✗ | ✓ | ✓ | ✗ | ✗ |\n|Ni| ✗ | ✗ | ✗ | ✗ | ✓ |\n|Se| ✓ | ✓ | ✗ | ✓ | ✗ |\n|Fi| ✓ | ✗ | ✓ | ✗ | ✗ |\n|Te| ✗ | ✓ | ✓ | ✓ | ✓ |\n\n→ [[信息二分法 · 总览矩阵]]","x":450,"y":-320,"width":320,"height":360},
+		{"id":"n1","type":"text","text":"## Information Elements\n# 信息元素\n八种核心心理范畴","x":-190,"y":-1180,"width":380,"height":160,"color":"1"},
+		{"id":"n15","type":"text","text":"## 信息二分法\nInformation Dichotomies\n3 基本 + 4 导出","x":-190,"y":-805,"width":380,"height":140},
+		{"id":"n9","type":"text","text":"## 逻辑群 Logic\n判断轴 — **客观结构**","x":465,"y":-1555,"width":290,"height":143,"color":"5"},
+		{"id":"n11","type":"text","text":"### Te 外倾逻辑\nExtraverted Logic\n\n**关键词：** 效率 · 方法 · 知识 · 功利\n\n**心境：** 评估性思维，逻辑判断\n\n","x":880,"y":-1440,"width":320,"height":255,"color":"5"},
+		{"id":"n10","type":"text","text":"### Ti 内倾逻辑\nIntroverted Logic\n\n**关键词：** 结构 · 分析 · 一致性 · 秩序\n\n**心境：** 分析性思维，系统调试","x":880,"y":-1755,"width":320,"height":240,"color":"5"},
+		{"id":"n12","type":"text","text":"## 伦理群 Ethics\n判断轴 — **主观价值**","x":465,"y":-805,"width":290,"height":140,"color":"2"},
+		{"id":"n8","type":"text","text":"### Ne 外倾直觉\nExtraverted Intuition\n\n**关键词：** 潜力 · 可能性 · 本质 · 多样性\n\n**心境：** 发现潜力，提出各种可能","x":-1240,"y":-700,"width":320,"height":252,"color":"6"},
+		{"id":"n7","type":"text","text":"### Ni 内倾直觉\nIntroverted Intuition\n\n**关键词：** 时间发展 · 因果 · 预测 · 历史性\n\n**心境：** 沉思状态，\"脱离时间\"\n","x":-1240,"y":-1020,"width":320,"height":240,"color":"6"}
+	],
+	"edges":[
+		{"id":"e2","fromNode":"n1","fromSide":"left","toNode":"n3","toSide":"right","label":"感知轴"},
+		{"id":"e4","fromNode":"n1","fromSide":"right","toNode":"n9","toSide":"left","label":"判断轴"},
+		{"id":"e6","fromNode":"n1","fromSide":"bottom","toNode":"n15","toSide":"top"},
+		{"id":"e15","fromNode":"n15","fromSide":"bottom","toNode":"n16","toSide":"top"},
+		{"id":"e16","fromNode":"n15","fromSide":"bottom","toNode":"n17","toSide":"top"},
+		{"id":"e17","fromNode":"n15","fromSide":"bottom","toNode":"n18","toSide":"top"},
+		{"id":"5aef286886bb433f","fromNode":"n1","fromSide":"left","toNode":"n6","toSide":"right","label":"感知轴"},
+		{"id":"e1c56d4f6380a7fc","fromNode":"n3","fromSide":"left","toNode":"n5","toSide":"right"},
+		{"id":"f859386253b7cfb2","fromNode":"n3","fromSide":"left","toNode":"n4","toSide":"right"},
+		{"id":"8975a78c558d7b76","fromNode":"n6","fromSide":"left","toNode":"n8","toSide":"right"},
+		{"id":"f345aab801d613c4","fromNode":"n1","fromSide":"right","toNode":"n12","toSide":"left","label":"判断轴"},
+		{"id":"af3dbe3487884b96","fromNode":"n9","fromSide":"right","toNode":"n10","toSide":"left"},
+		{"id":"558727d1c5f57662","fromNode":"n9","fromSide":"right","toNode":"n11","toSide":"left"},
+		{"id":"034f7f177019edad","fromNode":"n12","fromSide":"right","toNode":"n14","toSide":"left"},
+		{"id":"bf8ab8ebf7f79b13","fromNode":"n12","fromSide":"right","toNode":"n13","toSide":"left"},
+		{"id":"a7d76a3da1c08530","fromNode":"n6","fromSide":"left","toNode":"n7","toSide":"right"}
+	]
+}

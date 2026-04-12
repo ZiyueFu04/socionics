@@ -1,0 +1,33 @@
+{
+	"nodes":[
+		{"id":"n1","type":"text","text":"## 概述 Overview\n\n**定义：** Jung + Kępiński → 信息代谢模型\n**结构：** 2×4 矩阵 · 双环\n**定位规则：** F1+F2 → 推导全部\n**塔楼比喻：** 八扇窗 · 大窗=强 · 小窗=弱\n\n→ [[类型学/socionics/Model A/1.0概述]]","x":-180,"y":-560,"width":360,"height":160},
+		{"id":"n2","type":"text","text":"## 心理环 Mental Ring\n**意识的**\nEgo + Super-ego\n\n信息流: 1→2→3→4→1","x":-1100,"y":-180,"width":280,"height":120,"color":"5"},
+		{"id":"n3","type":"text","text":"## 生命环 Vital Ring\n**无意识的**\nSuper-id + Id\n\n信息流: 5→6→7→8→5","x":-1100,"y":140,"width":280,"height":120,"color":"4"},
+		{"id":"n4","type":"text","text":"## 自我区块 Ego Block\n\"我知道\" / \"他人需要我\"\n\n**强 · 意识 · 重视 · 动能**\n\n### F1 主导 Program [4D]\n全局感知 · 生活程序 · 惯性\n\n### F2 创造 Creative [3D]\n灵活工具 · 情境应对 · 接触\n\n→ [[1.1自我区块]]","x":-1600,"y":-340,"width":340,"height":260,"color":"5"},
+		{"id":"n5","type":"text","text":"## 超自我区块 Super-ego\n\"我应该\" / \"我不被需要\"\n\n**弱 · 意识 · 抑制 · 势能**\n\n### F4 痛点 PoLR [1D]\n最弱意识 · 信息扭曲 · 惯性\n\n### F3 角色 Role [2D]\n后备功能 · 标准遵循 · 接触\n\n→ [[1.2超自我区块]]","x":-600,"y":-340,"width":340,"height":260,"color":"5"},
+		{"id":"n6","type":"text","text":"## 超本我区块 Super-id\n\"我想要\" / \"我需要他人\"\n\n**弱 · 无意识 · 重视 · 势能**\n\n### F6 激活 Activating [2D]\n有条件参与 · 依赖支持 · 惯性\n\n### F5 暗示 Suggestive [1D]\n最弱无意识 · 被动接纳 · 接触\n\n→ [[1.3超本我区块]]","x":-1600,"y":0,"width":340,"height":260,"color":"4"},
+		{"id":"n7","type":"text","text":"## 本我区块 Id Block\n\"我能\" / \"他人不被需要\"\n\n**强 · 无意识 · 抑制 · 动能**\n\n### F7 忽视 Ignoring [3D]\n警告限制 · 无声保护 · 惯性\n\n### F8 展示 Demonstrative [4D]\n无声预防 · 拒绝讨论 · 接触\n\n→ [[1.4本我区块]]","x":-600,"y":0,"width":340,"height":260,"color":"4"},
+		{"id":"n8","type":"text","text":"## 强弱与维度\nStrength & Dimensionality\n\n**4D** F1·F8 (经验+规范+情境+全局)\n**3D** F2·F7 (经验+规范+情境)\n**2D** F3·F6 (经验+规范)\n**1D** F4·F5 (仅经验)\n\n→ [[功能二分法 · 强弱与维度]]","x":400,"y":-340,"width":300,"height":160,"color":"6"},
+		{"id":"n9","type":"text","text":"## 意识与价值\nConsciousness & Valuation\n\n**意识/无意识** Mental/Vital\n**重视/抑制** Valued/Subdued\n**语词/非语词** Verbal/Non-verbal\n**惯性/接触** Inert/Contact\n**大胆/谨慎** Bold/Cautious\n**评价/情境** Evaluatory/Situational\n**外显/内隐** Exterior/Interior\n**接受/产出** Accepting/Producing\n\n→ [[功能二分法 · 意识与价值]]","x":400,"y":-120,"width":300,"height":220,"color":"6"},
+		{"id":"n10","type":"text","text":"## 总览矩阵\nFull Matrix\n\n|F|D|S|C|V|I|\n|F1|4D|强|意|重|惯|\n|F2|3D|强|意|重|接|\n|F3|2D|弱|意|抑|接|\n|F4|1D|弱|意|抑|惯|\n|F5|1D|弱|无|重|接|\n|F6|2D|弱|无|重|惯|\n|F7|3D|强|无|抑|惯|\n|F8|4D|强|无|抑|接|\n\n→ [[功能二分法 · 总览矩阵]]","x":400,"y":140,"width":300,"height":200,"color":"6"},
+		{"id":"n11","type":"text","text":"## 对偶关系 Duality\n\n**我的 Ego** ↔ 对偶的 Super-id\n**我的 Super-ego** ↔ 对偶的 Id\n**互相保护 · 互相满足**","x":400,"y":400,"width":300,"height":120,"color":"2"},
+		{"id":"n12","type":"text","text":"## 定位规则\n\nF1 + F2 确定 → 推导 F3-F8\n\n8 × 2 = **16 种类型**\n\n静态/动态 · 内倾/外倾交替\n理性/非理性交替","x":-600,"y":400,"width":300,"height":120,"color":"2"},
+		{"id":"n0","type":"text","text":"## Model A\n# 信息代谢模型\nAushra Augustinavichiute\n\n**8 功能 · 4 区块 · 2 环 · 16 类型**","x":-180,"y":-165,"width":360,"height":210,"color":"1"}
+	],
+	"edges":[
+		{"id":"e0","fromNode":"n0","fromSide":"top","toNode":"n1","toSide":"bottom"},
+		{"id":"e1","fromNode":"n0","fromSide":"left","toNode":"n2","toSide":"right","label":"意识"},
+		{"id":"e2","fromNode":"n0","fromSide":"left","toNode":"n3","toSide":"right","label":"无意识"},
+		{"id":"e3","fromNode":"n2","fromSide":"left","toNode":"n4","toSide":"right","label":"强·重视"},
+		{"id":"e4","fromNode":"n2","fromSide":"left","toNode":"n5","toSide":"right","label":"弱·抑制"},
+		{"id":"e5","fromNode":"n3","fromSide":"left","toNode":"n6","toSide":"right","label":"弱·重视"},
+		{"id":"e6","fromNode":"n3","fromSide":"left","toNode":"n7","toSide":"right","label":"强·抑制"},
+		{"id":"e7","fromNode":"n0","fromSide":"right","toNode":"n8","toSide":"left","label":"功能属性"},
+		{"id":"e8","fromNode":"n0","fromSide":"right","toNode":"n9","toSide":"left"},
+		{"id":"e9","fromNode":"n0","fromSide":"right","toNode":"n10","toSide":"left"},
+		{"id":"e10","fromNode":"n0","fromSide":"bottom","toNode":"n12","toSide":"top"},
+		{"id":"e11","fromNode":"n0","fromSide":"bottom","toNode":"n11","toSide":"top"},
+		{"id":"e12","fromNode":"n4","fromSide":"bottom","toNode":"n6","toSide":"top","color":"3","label":"对偶互补"},
+		{"id":"e13","fromNode":"n5","fromSide":"bottom","toNode":"n7","toSide":"top","color":"3","label":"对偶保护"}
+	]
+}
